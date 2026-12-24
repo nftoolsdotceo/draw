@@ -1,0 +1,1191 @@
+{
+ "spec": "nftools-points-snapshot-v1",
+ "giveaway_spec": "nftools-giveaway-v2-points",
+ "version": 1,
+ "member_hashes": [
+  {
+   "salt_hex": "6c785d79466c9fedb8e4ee0284a5ca62f1fd6e5c008aaaa3211c2c7675f22060",
+   "season_public_id": "1f94b3f6ff",
+   "discord_user_id": "400000000000000100",
+   "member_hash": "32ba6c25167613466b6ceb5adfdc9cdd4ed55ce9a8881b9939fdfab57a5cdb35"
+  },
+  {
+   "salt_hex": "472d740df9a783b5277a6bc6f90e762d2a089c7151712831d5dfcd861ca1ad8e",
+   "season_public_id": "78ecd52fa8",
+   "discord_user_id": "400000000000000101",
+   "member_hash": "131bde4944aa3ea1f489f549cab6afcf07e65d82de844fa711f75a562fd5a6f6"
+  },
+  {
+   "salt_hex": "1f241659f38e192a8d5ea6dd440fc7cf4b46bbdfb5f6cffa255931fe384d1ae4",
+   "season_public_id": "e649978c60",
+   "discord_user_id": "400000000000000102",
+   "member_hash": "7796fe6abecd4db3aaab94996b101dd82f6cc68db1f2fc09e87ca35dc2050529"
+  },
+  {
+   "salt_hex": "143c9abe5523c7a8b68999bd62423460fccf6ea5c00b615155ccdec8865b81c2",
+   "season_public_id": "2136b7e0fe",
+   "discord_user_id": "400000000000000103",
+   "member_hash": "441b3588717d2e497f63933b265d9821a4690d6a0db6ed9d41d3126b1c09181f"
+  }
+ ],
+ "weights": [
+  {
+   "balance": 0,
+   "step": 1,
+   "cap": 100,
+   "weight": 0
+  },
+  {
+   "balance": 1,
+   "step": 1,
+   "cap": 100,
+   "weight": 1
+  },
+  {
+   "balance": 0,
+   "step": 1,
+   "cap": 100,
+   "weight": 0
+  },
+  {
+   "balance": 1,
+   "step": 1,
+   "cap": 100,
+   "weight": 1
+  },
+  {
+   "balance": 2,
+   "step": 1,
+   "cap": 100,
+   "weight": 2
+  },
+  {
+   "balance": 1,
+   "step": 1,
+   "cap": 100,
+   "weight": 1
+  },
+  {
+   "balance": 99,
+   "step": 1,
+   "cap": 100,
+   "weight": 99
+  },
+  {
+   "balance": 100,
+   "step": 1,
+   "cap": 100,
+   "weight": 100
+  },
+  {
+   "balance": 101,
+   "step": 1,
+   "cap": 100,
+   "weight": 100
+  },
+  {
+   "balance": 1000000000000,
+   "step": 1,
+   "cap": 100,
+   "weight": 100
+  },
+  {
+   "balance": 0,
+   "step": 20,
+   "cap": 5,
+   "weight": 0
+  },
+  {
+   "balance": 1,
+   "step": 20,
+   "cap": 5,
+   "weight": 0
+  },
+  {
+   "balance": 19,
+   "step": 20,
+   "cap": 5,
+   "weight": 0
+  },
+  {
+   "balance": 20,
+   "step": 20,
+   "cap": 5,
+   "weight": 1
+  },
+  {
+   "balance": 21,
+   "step": 20,
+   "cap": 5,
+   "weight": 1
+  },
+  {
+   "balance": 39,
+   "step": 20,
+   "cap": 5,
+   "weight": 1
+  },
+  {
+   "balance": 99,
+   "step": 20,
+   "cap": 5,
+   "weight": 4
+  },
+  {
+   "balance": 100,
+   "step": 20,
+   "cap": 5,
+   "weight": 5
+  },
+  {
+   "balance": 101,
+   "step": 20,
+   "cap": 5,
+   "weight": 5
+  },
+  {
+   "balance": 1000000000000,
+   "step": 20,
+   "cap": 5,
+   "weight": 5
+  },
+  {
+   "balance": 0,
+   "step": 7,
+   "cap": 3,
+   "weight": 0
+  },
+  {
+   "balance": 1,
+   "step": 7,
+   "cap": 3,
+   "weight": 0
+  },
+  {
+   "balance": 6,
+   "step": 7,
+   "cap": 3,
+   "weight": 0
+  },
+  {
+   "balance": 7,
+   "step": 7,
+   "cap": 3,
+   "weight": 1
+  },
+  {
+   "balance": 8,
+   "step": 7,
+   "cap": 3,
+   "weight": 1
+  },
+  {
+   "balance": 13,
+   "step": 7,
+   "cap": 3,
+   "weight": 1
+  },
+  {
+   "balance": 20,
+   "step": 7,
+   "cap": 3,
+   "weight": 2
+  },
+  {
+   "balance": 21,
+   "step": 7,
+   "cap": 3,
+   "weight": 3
+  },
+  {
+   "balance": 22,
+   "step": 7,
+   "cap": 3,
+   "weight": 3
+  },
+  {
+   "balance": 1000000000000,
+   "step": 7,
+   "cap": 3,
+   "weight": 3
+  },
+  {
+   "balance": 0,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 0
+  },
+  {
+   "balance": 1,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 0
+  },
+  {
+   "balance": 999999,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 0
+  },
+  {
+   "balance": 1000000,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 1
+  },
+  {
+   "balance": 1000001,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 1
+  },
+  {
+   "balance": 1999999,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 1
+  },
+  {
+   "balance": 99999999,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 99
+  },
+  {
+   "balance": 100000000,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 100
+  },
+  {
+   "balance": 100000001,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 100
+  },
+  {
+   "balance": 1000000000000,
+   "step": 1000000,
+   "cap": 100,
+   "weight": 100
+  }
+ ],
+ "bucket_cases": [
+  {
+   "name": "subset",
+   "balances": [
+    5,
+    25,
+    45,
+    45,
+    200
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    1,
+    2,
+    2,
+    5
+   ],
+   "fits": true
+  },
+  {
+   "name": "weight-outside-buckets",
+   "balances": [
+    5,
+    25,
+    45,
+    45,
+    200
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    3
+   ],
+   "fits": false
+  },
+  {
+   "name": "one-row-used-twice",
+   "balances": [
+    5,
+    25,
+    45,
+    45,
+    200
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    1,
+    1
+   ],
+   "fits": false
+  },
+  {
+   "name": "cap-bucket-two-rows",
+   "balances": [
+    1000,
+    100
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    5,
+    5
+   ],
+   "fits": true
+  },
+  {
+   "name": "cap-bucket-three-entrants",
+   "balances": [
+    1000,
+    100
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    5,
+    5,
+    5
+   ],
+   "fits": false
+  },
+  {
+   "name": "zero-weights-ignored",
+   "balances": [
+    20
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    0,
+    0,
+    1
+   ],
+   "fits": true
+  },
+  {
+   "name": "empty-snapshot-no-weight",
+   "balances": [],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    0
+   ],
+   "fits": true
+  },
+  {
+   "name": "empty-snapshot-one-weight",
+   "balances": [],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    1
+   ],
+   "fits": false
+  },
+  {
+   "name": "below-step-row-gives-no-bucket",
+   "balances": [
+    19
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    1
+   ],
+   "fits": false
+  },
+  {
+   "name": "weight-above-cap",
+   "balances": [
+    1000000
+   ],
+   "step": 20,
+   "cap": 5,
+   "weights": [
+    6
+   ],
+   "fits": false
+  }
+ ],
+ "seasons": [
+  {
+   "name": "sample",
+   "public_id": "905b4a5e18",
+   "salt_hex": "6e15cf22dabfef1d72fb974633607ce8d7cf76777c56fa70bf969625b2f36bc7",
+   "members": [
+    {
+     "discord_user_id": "400000000000000001",
+     "member_hash": "953ae2df74f2c511cad19733a080e3104f9b8622d04acdb63792046506cf2d0d"
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2"
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2"
+    },
+    {
+     "discord_user_id": "400000000000000004",
+     "member_hash": "25b10c80a462639b621f378d6f9207192376634798e8c7d50f15bb5077f945dd"
+    },
+    {
+     "discord_user_id": "400000000000000005",
+     "member_hash": "ca5341128fd0aef7eb2646f799683e5d6deb6a9b890182b9f23f8b5a38c8a6b9"
+    },
+    {
+     "discord_user_id": "400000000000000006",
+     "member_hash": "489e5985b9096bd745e3c99f9874155f231b4cfb5df4015524cb472b19582047"
+    },
+    {
+     "discord_user_id": "400000000000000007",
+     "member_hash": "d05bfc1d966191d0807647288a22d6580f698af27ab156a4796b9a91755f3a69"
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1"
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085"
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64"
+    },
+    {
+     "discord_user_id": "400000000000000011",
+     "member_hash": "ace65ca28b024549ac3d4aed30d0b6c419195b306d4c940a3accb9d58709e464"
+    },
+    {
+     "discord_user_id": "400000000000000012",
+     "member_hash": "1fa33fa60cc38bf0f84542f05d6c53312a324d4b757c61a4cc0be534064ddd72"
+    }
+   ],
+   "ledger": [
+    {
+     "discord_user_id": "400000000000000001",
+     "source": "activity",
+     "delta": 9
+    },
+    {
+     "discord_user_id": "400000000000000001",
+     "source": "activity",
+     "delta": 20
+    },
+    {
+     "discord_user_id": "400000000000000001",
+     "source": "activity",
+     "delta": 1
+    },
+    {
+     "discord_user_id": "400000000000000001",
+     "source": "activity",
+     "delta": 23
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "source": "activity",
+     "delta": 22
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "source": "activity",
+     "delta": 14
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "source": "activity",
+     "delta": 31
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "source": "activity",
+     "delta": 21
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 5
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 7
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 24
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 5
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 35
+    },
+    {
+     "discord_user_id": "400000000000000004",
+     "source": "activity",
+     "delta": 40
+    },
+    {
+     "discord_user_id": "400000000000000005",
+     "source": "activity",
+     "delta": 26
+    },
+    {
+     "discord_user_id": "400000000000000006",
+     "source": "activity",
+     "delta": 21
+    },
+    {
+     "discord_user_id": "400000000000000006",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "discord_user_id": "400000000000000007",
+     "source": "activity",
+     "delta": 16
+    },
+    {
+     "discord_user_id": "400000000000000007",
+     "source": "activity",
+     "delta": 34
+    },
+    {
+     "discord_user_id": "400000000000000007",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "source": "activity",
+     "delta": 40
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "source": "activity",
+     "delta": 17
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "source": "activity",
+     "delta": 1
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "source": "activity",
+     "delta": 12
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "source": "activity",
+     "delta": 13
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "source": "activity",
+     "delta": 34
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "source": "activity",
+     "delta": 34
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "source": "activity",
+     "delta": 36
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "source": "activity",
+     "delta": 33
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "source": "activity",
+     "delta": 26
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 17
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "source": "activity",
+     "delta": 17
+    },
+    {
+     "discord_user_id": "400000000000000005",
+     "source": "activity",
+     "delta": 30
+    },
+    {
+     "discord_user_id": "400000000000000005",
+     "source": "activity",
+     "delta": 12
+    },
+    {
+     "discord_user_id": "400000000000000007",
+     "source": "staff",
+     "delta": 250
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "source": "activity",
+     "delta": 40
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "source": "staff",
+     "delta": -3
+    },
+    {
+     "discord_user_id": "400000000000000011",
+     "source": "activity",
+     "delta": 7
+    },
+    {
+     "discord_user_id": "400000000000000012",
+     "source": "staff",
+     "delta": 60
+    },
+    {
+     "discord_user_id": "400000000000000005",
+     "source": "staff",
+     "delta": -68
+    }
+   ],
+   "rows": [
+    {
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64",
+     "balance": 154
+    },
+    {
+     "member_hash": "1fa33fa60cc38bf0f84542f05d6c53312a324d4b757c61a4cc0be534064ddd72",
+     "balance": 60
+    },
+    {
+     "member_hash": "25b10c80a462639b621f378d6f9207192376634798e8c7d50f15bb5077f945dd",
+     "balance": 40
+    },
+    {
+     "member_hash": "489e5985b9096bd745e3c99f9874155f231b4cfb5df4015524cb472b19582047",
+     "balance": 46
+    },
+    {
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2",
+     "balance": 113
+    },
+    {
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1",
+     "balance": 93
+    },
+    {
+     "member_hash": "953ae2df74f2c511cad19733a080e3104f9b8622d04acdb63792046506cf2d0d",
+     "balance": 53
+    },
+    {
+     "member_hash": "ace65ca28b024549ac3d4aed30d0b6c419195b306d4c940a3accb9d58709e464",
+     "balance": 7
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "balance": 106
+    },
+    {
+     "member_hash": "d05bfc1d966191d0807647288a22d6580f698af27ab156a4796b9a91755f3a69",
+     "balance": 310
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "balance": 110
+    }
+   ],
+   "entries": [
+    {
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64",
+     "source": "activity",
+     "delta": 26
+    },
+    {
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64",
+     "source": "activity",
+     "delta": 33
+    },
+    {
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64",
+     "source": "activity",
+     "delta": 34
+    },
+    {
+     "member_hash": "12152b6738ca7a104f663d6ac6d6aaa49a14d14d27abe75af865f913b0950d64",
+     "source": "activity",
+     "delta": 36
+    },
+    {
+     "member_hash": "1fa33fa60cc38bf0f84542f05d6c53312a324d4b757c61a4cc0be534064ddd72",
+     "source": "staff",
+     "delta": 60
+    },
+    {
+     "member_hash": "25b10c80a462639b621f378d6f9207192376634798e8c7d50f15bb5077f945dd",
+     "source": "activity",
+     "delta": 40
+    },
+    {
+     "member_hash": "489e5985b9096bd745e3c99f9874155f231b4cfb5df4015524cb472b19582047",
+     "source": "activity",
+     "delta": 21
+    },
+    {
+     "member_hash": "489e5985b9096bd745e3c99f9874155f231b4cfb5df4015524cb472b19582047",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2",
+     "source": "activity",
+     "delta": 14
+    },
+    {
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2",
+     "source": "activity",
+     "delta": 21
+    },
+    {
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2",
+     "source": "activity",
+     "delta": 22
+    },
+    {
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "member_hash": "7d5fe8894ff53af8945eb9aa8b1faa17236094c002e63c2887991b16c03284d2",
+     "source": "activity",
+     "delta": 31
+    },
+    {
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1",
+     "source": "activity",
+     "delta": 1
+    },
+    {
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1",
+     "source": "activity",
+     "delta": 17
+    },
+    {
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1",
+     "source": "activity",
+     "delta": 25
+    },
+    {
+     "member_hash": "80b88f89621aeb805c1e93a3ac4d59d340d86e51db9937c99617fb15076484f1",
+     "source": "activity",
+     "delta": 40
+    },
+    {
+     "member_hash": "953ae2df74f2c511cad19733a080e3104f9b8622d04acdb63792046506cf2d0d",
+     "source": "activity",
+     "delta": 1
+    },
+    {
+     "member_hash": "953ae2df74f2c511cad19733a080e3104f9b8622d04acdb63792046506cf2d0d",
+     "source": "activity",
+     "delta": 9
+    },
+    {
+     "member_hash": "953ae2df74f2c511cad19733a080e3104f9b8622d04acdb63792046506cf2d0d",
+     "source": "activity",
+     "delta": 20
+    },
+    {
+     "member_hash": "953ae2df74f2c511cad19733a080e3104f9b8622d04acdb63792046506cf2d0d",
+     "source": "activity",
+     "delta": 23
+    },
+    {
+     "member_hash": "ace65ca28b024549ac3d4aed30d0b6c419195b306d4c940a3accb9d58709e464",
+     "source": "activity",
+     "delta": 7
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "source": "activity",
+     "delta": 12
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "source": "activity",
+     "delta": 13
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "source": "activity",
+     "delta": 34
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "source": "activity",
+     "delta": 40
+    },
+    {
+     "member_hash": "ba01836096fd63ddf69371393ef22dd1b6ae8db393b840a5349c6c4e96606085",
+     "source": "staff",
+     "delta": -3
+    },
+    {
+     "member_hash": "ca5341128fd0aef7eb2646f799683e5d6deb6a9b890182b9f23f8b5a38c8a6b9",
+     "source": "activity",
+     "delta": 12
+    },
+    {
+     "member_hash": "ca5341128fd0aef7eb2646f799683e5d6deb6a9b890182b9f23f8b5a38c8a6b9",
+     "source": "activity",
+     "delta": 26
+    },
+    {
+     "member_hash": "ca5341128fd0aef7eb2646f799683e5d6deb6a9b890182b9f23f8b5a38c8a6b9",
+     "source": "activity",
+     "delta": 30
+    },
+    {
+     "member_hash": "ca5341128fd0aef7eb2646f799683e5d6deb6a9b890182b9f23f8b5a38c8a6b9",
+     "source": "staff",
+     "delta": -68
+    },
+    {
+     "member_hash": "d05bfc1d966191d0807647288a22d6580f698af27ab156a4796b9a91755f3a69",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "member_hash": "d05bfc1d966191d0807647288a22d6580f698af27ab156a4796b9a91755f3a69",
+     "source": "activity",
+     "delta": 16
+    },
+    {
+     "member_hash": "d05bfc1d966191d0807647288a22d6580f698af27ab156a4796b9a91755f3a69",
+     "source": "activity",
+     "delta": 34
+    },
+    {
+     "member_hash": "d05bfc1d966191d0807647288a22d6580f698af27ab156a4796b9a91755f3a69",
+     "source": "staff",
+     "delta": 250
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 5
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 5
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 7
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 17
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 17
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 24
+    },
+    {
+     "member_hash": "e1a80b328abff7769c876b836f92342d4c593fc6da116c1703eac92a0e82a1d2",
+     "source": "activity",
+     "delta": 35
+    }
+   ],
+   "snapshot_hash": "f3f93b99f92d77f41b71cb0397b80a3dbb69d2c62153ce01c40afa4ccf71addd",
+   "ledger_hash": "633259a99529abe40a62cafe7af01d827cf8dc3029c51a407aedd184174d61e7",
+   "snapshot_count": 11,
+   "snapshot_total": 1092
+  },
+  {
+   "name": "empty",
+   "public_id": "bc6e07e00e",
+   "salt_hex": "48593a81d6f373fd7cbaca5f4ac8fdd0d67118047d76f7802f012f54e9823875",
+   "members": [],
+   "ledger": [],
+   "rows": [],
+   "entries": [],
+   "snapshot_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ledger_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "snapshot_count": 0,
+   "snapshot_total": 0
+  },
+  {
+   "name": "zero-sum",
+   "public_id": "b69e9cfb6e",
+   "salt_hex": "c5d6441bf77537c24142ae58f3b8ccf2012dd5fbbd8fed22f72d48257d29c7ca",
+   "members": [
+    {
+     "discord_user_id": "400000000000000001",
+     "member_hash": "a60e23251d8b634d40092df37e29fb12ab585d54d1806cbe797fa9002e54891d"
+    }
+   ],
+   "ledger": [
+    {
+     "discord_user_id": "400000000000000001",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "discord_user_id": "400000000000000001",
+     "source": "staff",
+     "delta": -10
+    }
+   ],
+   "rows": [],
+   "entries": [
+    {
+     "member_hash": "a60e23251d8b634d40092df37e29fb12ab585d54d1806cbe797fa9002e54891d",
+     "source": "activity",
+     "delta": 10
+    },
+    {
+     "member_hash": "a60e23251d8b634d40092df37e29fb12ab585d54d1806cbe797fa9002e54891d",
+     "source": "staff",
+     "delta": -10
+    }
+   ],
+   "snapshot_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ledger_hash": "495d81af3c6bc07c3f97373c6ae0057e4368aa5763097265fcafac78a15fc758",
+   "snapshot_count": 0,
+   "snapshot_total": 0
+  }
+ ],
+ "giveaways": [
+  {
+   "name": "points-sample",
+   "public_id": "f87e0767bf",
+   "secret_hex": "2aaf5b018788c6c8fef72165aa66279e07f04ec658631035677793e97423e3ae",
+   "secret_commitment": "89fc65d917a8a1da32187b69ab3bcba488b764af448dba369768ca27d665d7fe",
+   "salt_hex": "dfdf105ddba5c3804fae4952c73dad624755e2849401c98a74408edbec2d80ed",
+   "entrants": [
+    {
+     "discord_user_id": "400000000000000001",
+     "weight": 2,
+     "entrant_hash": "20a405bded6d13c5380aec2e71391c308a4d290ab84c072689e45dcb7a64cebb",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000002",
+     "weight": 5,
+     "entrant_hash": "e8a80fe447bc8ff27f0ec01a3cb425eddcc97dcb677763887365e242e5fe30e5",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000003",
+     "weight": 5,
+     "entrant_hash": "5d19e229437515f57820be6f188e4b537624f2395548eb7a25c54a65b84fdb0c",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000004",
+     "weight": 2,
+     "entrant_hash": "3b4af0c7a9e44397db4b1a7d41cc0c51a0cc75ff12cbc4c8501339eba3803385",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000005",
+     "weight": 0,
+     "entrant_hash": "4411d546de60bd5f1b4aace4f96a9f8cae588bf5437976ca6fdaffabc0401454",
+     "reason": "no_points"
+    },
+    {
+     "discord_user_id": "400000000000000006",
+     "weight": 2,
+     "entrant_hash": "a627302494c4218cd6eee37e6d770de3167b3bc9ce1909145e51e2cadfc40649",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000007",
+     "weight": 5,
+     "entrant_hash": "f3ad894daa078aa5ee9fccb9d0eebed7c3255f985f409bb330c253a3faf3b50c",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000008",
+     "weight": 4,
+     "entrant_hash": "a4f6a340fa2398a632087c51e92574f5ec6e6b51a15425b8c5c0fab12e25cef7",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000009",
+     "weight": 5,
+     "entrant_hash": "3eb5e4314d5f05ca3e2d7dba9e373203b8349277dcc3b7a43caa748e825e19d8",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000010",
+     "weight": 5,
+     "entrant_hash": "cee770cc768397060398d9cf44b46933cebedac52f7c741d7f62a3d5d0015bbc",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000011",
+     "weight": 0,
+     "entrant_hash": "073144fcd349b629f42366276e0b734c85f6ce6460418c5200476969c2ca423a",
+     "reason": "no_points"
+    },
+    {
+     "discord_user_id": "400000000000000012",
+     "weight": 3,
+     "entrant_hash": "9a90b5ddb5067fe333792fa13939563646f7b269866d085d613a3a7e10043c09",
+     "reason": null
+    },
+    {
+     "discord_user_id": "400000000000000013",
+     "weight": 0,
+     "entrant_hash": "a4cc5e5cfe9327086e406b0c0f87eec756801b591ca7292c38452287fe48c9e6",
+     "reason": "no_points"
+    }
+   ],
+   "manifest": [
+    {
+     "entrant_hash": "20a405bded6d13c5380aec2e71391c308a4d290ab84c072689e45dcb7a64cebb",
+     "weight": 2
+    },
+    {
+     "entrant_hash": "3b4af0c7a9e44397db4b1a7d41cc0c51a0cc75ff12cbc4c8501339eba3803385",
+     "weight": 2
+    },
+    {
+     "entrant_hash": "3eb5e4314d5f05ca3e2d7dba9e373203b8349277dcc3b7a43caa748e825e19d8",
+     "weight": 5
+    },
+    {
+     "entrant_hash": "5d19e229437515f57820be6f188e4b537624f2395548eb7a25c54a65b84fdb0c",
+     "weight": 5
+    },
+    {
+     "entrant_hash": "9a90b5ddb5067fe333792fa13939563646f7b269866d085d613a3a7e10043c09",
+     "weight": 3
+    },
+    {
+     "entrant_hash": "a4f6a340fa2398a632087c51e92574f5ec6e6b51a15425b8c5c0fab12e25cef7",
+     "weight": 4
+    },
+    {
+     "entrant_hash": "a627302494c4218cd6eee37e6d770de3167b3bc9ce1909145e51e2cadfc40649",
+     "weight": 2
+    },
+    {
+     "entrant_hash": "cee770cc768397060398d9cf44b46933cebedac52f7c741d7f62a3d5d0015bbc",
+     "weight": 5
+    },
+    {
+     "entrant_hash": "e8a80fe447bc8ff27f0ec01a3cb425eddcc97dcb677763887365e242e5fe30e5",
+     "weight": 5
+    },
+    {
+     "entrant_hash": "f3ad894daa078aa5ee9fccb9d0eebed7c3255f985f409bb330c253a3faf3b50c",
+     "weight": 5
+    }
+   ],
+   "manifest_hash": "11eda21276c91f40ec756ce2112daa074c10e6f11ec74cc425b0230c33362f21",
+   "manifest_count": 10,
+   "manifest_total_weight": 38,
+   "freeze_slot": 306590658,
+   "target_slot": 306591108,
+   "block_slot": 306591109,
+   "block_hash": "AwYM4h3amJbjx7UYutbiopmJPEbpsA3TPDyzSw7wbtsd",
+   "seed": "cdfbd6da4835ca148fc051fee74069adfccc4ba69999e00681ab68b2dc9c05ce",
+   "seed_v1_domain": "27c0c1c87e4d18438646e6bdb9c7ae76da350b263b7659c1788cda27485de6f1",
+   "winners_count": 3,
+   "picks": [
+    {
+     "pick_index": 0,
+     "entrant_hash": "3b4af0c7a9e44397db4b1a7d41cc0c51a0cc75ff12cbc4c8501339eba3803385"
+    },
+    {
+     "pick_index": 1,
+     "entrant_hash": "cee770cc768397060398d9cf44b46933cebedac52f7c741d7f62a3d5d0015bbc"
+    },
+    {
+     "pick_index": 2,
+     "entrant_hash": "3eb5e4314d5f05ca3e2d7dba9e373203b8349277dcc3b7a43caa748e825e19d8"
+    }
+   ],
+   "rerolls": [],
+   "points": {
+    "season_public_id": "905b4a5e18",
+    "snapshot_hash": "f3f93b99f92d77f41b71cb0397b80a3dbb69d2c62153ce01c40afa4ccf71addd",
+    "step": 20,
+    "cap": 5
+   },
+   "weights_fit": true
+  }
+ ]
+}

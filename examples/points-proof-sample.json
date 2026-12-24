@@ -1,0 +1,104 @@
+{
+ "spec": "nftools-giveaway-v2-points",
+ "public_id": "f87e0767bf",
+ "status": "drawn",
+ "failed_from_status": null,
+ "title": "t",
+ "prize": "p",
+ "ends_at": "2026-11-09T11:59:00+00:00",
+ "entry_count": 13,
+ "winners_count": 3,
+ "weight_mode": "points_snapshot",
+ "published_at": null,
+ "cancelled_at": null,
+ "secret_commitment": "89fc65d917a8a1da32187b69ab3bcba488b764af448dba369768ca27d665d7fe",
+ "frozen_at": "2026-11-09T12:00:00.250000+00:00",
+ "manifest_hash": "11eda21276c91f40ec756ce2112daa074c10e6f11ec74cc425b0230c33362f21",
+ "manifest_count": 10,
+ "manifest_total_weight": 38,
+ "freeze_slot": 306590658,
+ "target_slot": 306591108,
+ "entrants": [
+  {
+   "entrant_hash": "20a405bded6d13c5380aec2e71391c308a4d290ab84c072689e45dcb7a64cebb",
+   "weight": 2
+  },
+  {
+   "entrant_hash": "3b4af0c7a9e44397db4b1a7d41cc0c51a0cc75ff12cbc4c8501339eba3803385",
+   "weight": 2
+  },
+  {
+   "entrant_hash": "3eb5e4314d5f05ca3e2d7dba9e373203b8349277dcc3b7a43caa748e825e19d8",
+   "weight": 5
+  },
+  {
+   "entrant_hash": "5d19e229437515f57820be6f188e4b537624f2395548eb7a25c54a65b84fdb0c",
+   "weight": 5
+  },
+  {
+   "entrant_hash": "9a90b5ddb5067fe333792fa13939563646f7b269866d085d613a3a7e10043c09",
+   "weight": 3
+  },
+  {
+   "entrant_hash": "a4f6a340fa2398a632087c51e92574f5ec6e6b51a15425b8c5c0fab12e25cef7",
+   "weight": 4
+  },
+  {
+   "entrant_hash": "a627302494c4218cd6eee37e6d770de3167b3bc9ce1909145e51e2cadfc40649",
+   "weight": 2
+  },
+  {
+   "entrant_hash": "cee770cc768397060398d9cf44b46933cebedac52f7c741d7f62a3d5d0015bbc",
+   "weight": 5
+  },
+  {
+   "entrant_hash": "e8a80fe447bc8ff27f0ec01a3cb425eddcc97dcb677763887365e242e5fe30e5",
+   "weight": 5
+  },
+  {
+   "entrant_hash": "f3ad894daa078aa5ee9fccb9d0eebed7c3255f985f409bb330c253a3faf3b50c",
+   "weight": 5
+  }
+ ],
+ "block_slot": 306591109,
+ "block_hash": "AwYM4h3amJbjx7UYutbiopmJPEbpsA3TPDyzSw7wbtsd",
+ "block_time": 1794225605,
+ "secret_revealed": "2aaf5b018788c6c8fef72165aa66279e07f04ec658631035677793e97423e3ae",
+ "salt_revealed": "dfdf105ddba5c3804fae4952c73dad624755e2849401c98a74408edbec2d80ed",
+ "picks": [
+  {
+   "pick_index": 0,
+   "entrant_hash": "3b4af0c7a9e44397db4b1a7d41cc0c51a0cc75ff12cbc4c8501339eba3803385",
+   "kind": "winner",
+   "status": "awaiting_claim",
+   "rerolled_at": null,
+   "rerolled_by_request_id": null,
+   "drawn_by_request_id": null
+  },
+  {
+   "pick_index": 1,
+   "entrant_hash": "cee770cc768397060398d9cf44b46933cebedac52f7c741d7f62a3d5d0015bbc",
+   "kind": "winner",
+   "status": "awaiting_claim",
+   "rerolled_at": null,
+   "rerolled_by_request_id": null,
+   "drawn_by_request_id": null
+  },
+  {
+   "pick_index": 2,
+   "entrant_hash": "3eb5e4314d5f05ca3e2d7dba9e373203b8349277dcc3b7a43caa748e825e19d8",
+   "kind": "winner",
+   "status": "awaiting_claim",
+   "rerolled_at": null,
+   "rerolled_by_request_id": null,
+   "drawn_by_request_id": null
+  }
+ ],
+ "reroll_requests": [],
+ "points": {
+  "season_public_id": "905b4a5e18",
+  "snapshot_hash": "f3f93b99f92d77f41b71cb0397b80a3dbb69d2c62153ce01c40afa4ccf71addd",
+  "step": 20,
+  "cap": 5
+ }
+}
